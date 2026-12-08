@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CNFET | Beyond Silicon</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand"><span class="brand-icon">◈</span> NANO<span>TECH</span></div>
+  <div class="top-label">EDC • SEMESTER 1</div>
+  <button class="fullscreen" onclick="toggleFullscreen()">⛶ Fullscreen</button>
+</header>
+
+<div class="progress-track">
+  <div id="progress"></div>
+</div>
+
+<main id="presentation">
+
+<!-- SLIDE 1 -->
+<section class="slide active">
+  <div class="hero-layout">
+    <div class="hero-content">
+      <span class="eyebrow">THE NEXT GENERATION OF ELECTRONICS</span>
+      <h1>BEYOND<br><span>SILICON.</span></h1>
+      <h2>Carbon Nanotube Field-Effect Transistor</h2>
+      <p class="hero-description">
+        Discover how an extraordinary material at the nanoscale
+        could redefine the future of electronic devices.
+      </p>
+      <div class="hero-tags">
+        <span>01 / NANO ELECTRONICS</span>
+        <span>EDC PRESENTATION</span>
+      </div>
+      <button class="primary-btn" onclick="nextSlide()">
+        Explore the Technology <span>→</span>
+      </button>
+    </div>
+
+    <div class="hero-art">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="nanotube">
+        <div class="tube-line"></div>
+        <div class="tube-line"></div>
+        <div class="tube-line"></div>
+        <div class="tube-line"></div>
+        <div class="tube-line"></div>
+        <div class="tube-line"></div>
+        <div class="tube-line"></div>
+      </div>
+      <div class="floating-label label-top">NANOSCALE</div>
+      <div class="floating-label label-bottom">CARBON × 10⁻⁹</div>
+      <div class="glow-dot"></div>
+    </div>
+  </div>
+  <div class="bottom-note">ELECTRONIC DEVICES & CIRCUITS</div>
+</section>
+
+<!-- SLIDE 2 -->
+<section class="slide">
+  <div class="slide-heading">
+    <span class="eyebrow">01 / THE BASICS</span>
+    <h1>First, understand the <span>transistor.</span></h1>
+    <p>A tiny electronic switch that controls the flow of current.</p>
+  </div>
+
+  <div class="two-column">
+    <div class="info-card">
+      <div class="big-number">FET</div>
+      <h3>Field-Effect Transistor</h3>
+      <p>A semiconductor device in which an electric field controls current flowing between two terminals.</p>
+      <ul class="clean-list">
+        <li>Source (S) – Supplies charge carriers</li>
+        <li>Drain (D) – Collects charge carriers</li>
+        <li>Gate (G) – Controls the channel</li>
+        <li>Channel – Path for current flow</li>
+      </ul>
+    </div>
+
+    <div class="info-card water-card">
+      <span class="mini-label">THE WATER TAP ANALOGY</span>
+      <div class="tap-visual">
+        <div class="tap-knob">✥</div>
+        <div class="tap-pipe"><div class="water-flow"></div></div>
+        <div class="water-drop">●</div>
+      </div>
+      <div class="analogy-list">
+        <p><b>Source</b> <span>Water inlet</span></p>
+        <p><b>Drain</b> <span>Water outlet</span></p>
+        <p><b>Gate</b> <span>Tap handle</span></p>
+        <p><b>Channel</b> <span>Water pipe</span></p>
+      </div>
+      <p class="small-note">The gate controls how easily current flows through the channel.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 3 -->
+<section class="slide">
+  <div class="slide-heading">
+    <span class="eyebrow">02 / THE CHALLENGE</span>
+    <h1>Why look <span>beyond silicon?</span></h1>
+    <p>As transistor dimensions shrink, controlling their behaviour becomes increasingly difficult.</p>
+  </div>
+
+  <div class="two-column">
+    <div class="marketplace">
+      <div class="market-title">THE CROWDED MARKETPLACE</div>
+      <div class="crowd">
+        <span>●</span><span>●</span><span>●</span><span>●</span>
+        <span>●</span><span>●</span><span>●</span><span>●</span>
+        <span>●</span><span>●</span><span>●</span><span>●</span>
+        <span>●</span><span>●</span><span>●</span><span>●</span>
+      </div>
+      <h3>Conventional Silicon</h3>
+      <p>At very small dimensions, short-channel effects, leakage and electrostatic control become challenging.</p>
+      <div class="issue-tags">
+        <span>Leakage</span><span>Heat</span><span>Short-channel effects</span>
+      </div>
+    </div>
+
+    <div class="solution-card">
+      <div class="market-title">THE BULLET TRAIN TUNNEL</div>
+      <div class="tunnel">
+        <div class="train">➜</div>
+        <div class="tunnel-line"></div>
+        <div class="tunnel-line"></div>
+        <div class="tunnel-line"></div>
+      </div>
+      <h3>Carbon Nanotube</h3>
+      <p>A nanoscale channel that can offer excellent electrostatic control and near-ballistic carrier transport.</p>
+      <div class="issue-tags positive">
+        <span>High mobility</span><span>Low power potential</span>
+      </div>
+    </div>
+  </div>
+  <div class="callout">
+    <b>The big idea:</b> Replace the conventional silicon channel with a semiconducting carbon nanotube.
+  </div>
+</section>
+
+<!-- SLIDE 4 -->
+<section class="slide">
+  <div class="slide-heading">
+    <span class="eyebrow">03 / CONSTRUCTION</span>
+    <h1>Meet the <span>CNFET.</span></h1>
+    <p>A three-terminal transistor using a carbon nanotube as its conducting channel.</p>
+  </div>
+
+  <div class="construction-layout">
+    <div class="structure-visual">
+      <div class="gate-metal">GATE (G)</div>
+      <div class="dielectric">HIGH-κ GATE DIELECTRIC</div>
+      <div class="cnt-channel">
+        <span>SOURCE (S)</span>
+        <div class="cnt-cylinder">CNT CHANNEL</div>
+        <span>DRAIN (D)</span>
+      </div>
+      <div class="oxide">SILICON DIOXIDE (SiO₂)</div>
+      <div class="substrate">SILICON SUBSTRATE</div>
+    </div>
+
+    <div class="construction-details">
+      <div class="detail-item"><b>01</b><div><strong>Substrate</strong><p>Provides mechanical support.</p></div></div>
+      <div class="detail-item"><b>02</b><div><strong>Insulator</strong><p>SiO₂ separates the device from the substrate.</p></div></div>
+      <div class="detail-item"><b>03</b><div><strong>CNT Channel</strong><p>Semiconducting nanotube carries charge.</p></div></div>
+      <div class="detail-item"><b>04</b><div><strong>Source & Drain</strong><p>Electrical contacts at both ends.</p></div></div>
+      <div class="detail-item"><b>05</b><div><strong>Gate & Dielectric</strong><p>Controls channel conduction using an electric field.</p></div></div>
+    </div>
+  </div>
+  <p class="small-note center">Conceptual cross-sectional arrangement. Actual CNFET structures vary.</p>
+</section>
+
+<!-- SLIDE 5 -->
+<section class="slide">
+  <div class="slide-heading">
+    <span class="eyebrow">04 / THE MATERIAL</span>
+    <h1>What makes a <span>nanotube special?</span></h1>
+    <p>A carbon nanotube is a hollow cylinder formed from a rolled graphene sheet.</p>
+  </div>
+
+  <div class="two-column">
+    <div class="info-card">
+      <div class="graphene-visual">
+        <div class="hex-grid"></div>
+        <div class="roll-arrow">↻</div>
+        <div class="mini-tube"></div>
+      </div>
+      <h3>From Graphene to CNT</h3>
+      <p>Rolling a graphene sheet into a cylindrical structure creates a carbon nanotube.</p>
+      <div class="property-tags">
+        <span>Very small diameter</span><span>High strength</span>
+        <span>High mobility</span><span>Flexible</span>
+      </div>
+    </div>
+
+    <div class="info-card">
+      <span class="mini-label">UNDERSTANDING CHIRALITY</span>
+      <h3>How is the tube rolled?</h3>
+      <p>Chirality describes the arrangement of carbon atoms around the nanotube. It is represented by two integers (n,m).</p>
+      <div class="chirality-types">
+        <div><div class="chirality armchair"></div><b>Armchair</b></div>
+        <div><div class="chirality zigzag"></div><b>Zigzag</b></div>
+        <div><div class="chirality chiral"></div><b>Chiral</b></div>
+      </div>
+      <p class="small-note">Chirality determines whether a CNT is metallic or semiconducting. CNFET switching channels require suitable semiconducting tubes.</p>
+    </div>
+  </div>
+
+  <div class="formula-box">
+    <span>CARBON NANOTUBE DIAMETER</span>
+    <div class="formula">D<sub>CNT</sub> = <span class="fraction"><span>a</span><span>π</span></span> √(n² + m² + nm)</div>
+    <p>a ≈ 0.246 nm (graphene lattice constant)</p>
+  </div>
+</section>
+
+<!-- SLIDE 6 -->
+<section class="slide">
+  <div class="slide-heading">
+    <span class="eyebrow">05 / WORKING PRINCIPLE</span>
+    <h1>One gate. Two <span>states.</span></h1>
+    <p>Gate-to-source voltage controls drain-to-source current.</p>
+  </div>
+
+  <div class="simulation">
+    <div class="simulation-top">
+      <div><span class="mini-label">INTERACTIVE SIMULATION</span><h3>Control the CNFET gate</h3></div>
+      <span id="stateBadge" class="state-badge off">OFF STATE</span>
+    </div>
+
+    <div class="circuit-demo" id="circuitDemo">
+      <div class="terminal source">SOURCE</div>
+      <div class="electron-path">
+        <div class="electrons" id="electrons">●　●　●　●　●　●</div>
+        <div class="channel-line"></div>
+      </div>
+      <div class="terminal drain">DRAIN</div>
+      <div class="gate-indicator" id="gateIndicator">GATE: 0 V</div>
+    </div>
+
+    <div class="simulation-controls">
+      <div><span class="mini-label">GATE VOLTAGE</span><h2 id="gateVoltage">0.0 V</h2></div>
+      <input id="gateSlider" type="range" min="0" max="2" step="0.1" value="0">
+      <button class="primary-btn" onclick="toggleGate()">Toggle Gate</button>
+    </div>
+    <p id="simulationText" class="simulation-message">Insufficient gate voltage. The channel is OFF.</p>
+  </div>
+
+  <div class="two-column compact">
+    <div class="state-card off-card">
+      <b>01 / OFF CONDITION</b>
+      <div class="formula">V<sub>GS</sub> &lt; V<sub>th</sub></div>
+      <p>High energy barrier prevents significant carrier injection. Drain current is very small.</p>
+    </div>
+    <div class="state-card on-card">
+      <b>02 / ON CONDITION</b>
+      <div class="formula">V<sub>GS</sub> &gt; V<sub>th</sub></div>
+      <p>Gate voltage lowers the barrier and allows charge carriers to travel through the CNT.</p>
+    </div>
+  </div>
+  <div class="formula-box">
+    <span>APPROXIMATE THRESHOLD VOLTAGE</span>
+    <div class="formula">V<sub>th</sub> ≈ 0.436 / D<sub>CNT</sub></div>
+    <p>D in nm; approximate ideal semiconducting CNT relationship.</p>
+  </div>
+</section>
+
+<!-- SLIDE 7 -->
+<section class="slide">
+  <div class="slide-heading">
+    <span class="eyebrow">06 / CLASSIFICATION</span>
+    <h1>Three types of <span>CNFET.</span></h1>
+    <p>Different architectures use different mechanisms to control carrier transport.</p>
+  </div>
+
+  <div class="three-cards">
+    <div class="type-card">
+      <div class="type-number">01</div>
+      <div class="type-icon">◈</div>
+      <h3>MOSFET-Like CNFET</h3>
+      <p>Uses an intrinsic CNT channel with doped source and drain extensions.</p>
+      <div class="type-footer">GATE-CONTROLLED CHANNEL</div>
+    </div>
+    <div class="type-card featured">
+      <div class="type-number">02</div>
+      <div class="type-icon">⇄</div>
+      <h3>Schottky Barrier CNFET</h3>
+      <p>Uses metal-CNT contacts. Gate voltage modulates the contact barriers.</p>
+      <div class="type-footer">BARRIER MODULATION</div>
+    </div>
+    <div class="type-card">
+      <div class="type-number">03</div>
+      <div class="type-icon">⇢</div>
+      <h3>Tunneling CNFET</h3>
+      <p>Uses band-to-band tunneling to achieve specialized low-power switching.</p>
+      <div class="type-footer">QUANTUM TUNNELING</div>
+    </div>
+  </div>
+
+  <div class="callout">
+    <b>Remember:</b> MOSFET-like devices control channel conduction, Schottky devices control injection barriers, and tunneling devices use band-to-band tunneling.
+  </div>
+</section>
+
+<!-- SLIDE 8 -->
+<section class="slide">
+  <div class="slide-heading">
+    <span class="eyebrow">07 / ELECTRICAL CHARACTERISTICS</span>
+    <h1>Reading the <span>I–V curves.</span></h1>
+    <p>Understanding the relationship between voltage and drain current.</p>
+  </div>
+
+  <div class="two-column">
+    <div class="chart-card">
+      <h3>Output Characteristics</h3>
+      <p>I<sub>DS</sub> vs V<sub>DS</sub></p>
+      <div class="chart-wrap"><canvas id="outputChart"></canvas></div>
+      <div class="chart-description">
+        At low drain voltage, current increases. At higher drain voltage, it approaches saturation.
+      </div>
+    </div>
+    <div class="chart-card">
+      <h3>Transfer Characteristics</h3>
+      <p>I<sub>DS</sub> vs V<sub>GS</sub></p>
+      <div class="chart-wrap"><canvas id="transferChart"></canvas></div>
+      <div class="chart-description">
+        Current rises as gate voltage crosses the threshold region.
+      </div>
+    </div>
+  </div>
+  <div class="callout">
+    <b>Key observation:</b> Gate voltage controls the channel, while drain voltage influences the operating region.
+  </div>
+</section>
+
+<!-- SLIDE 9 -->
+<section class="slide">
+  <div class="slide-heading">
+    <span class="eyebrow">08 / COMPARISON</span>
+    <h1>Silicon vs <span>Carbon Nanotube.</span></h1>
+    <p>Two channel materials. Two different approaches to nanoscale electronics.</p>
+  </div>
+
+  <div class="comparison-table">
+    <div class="table-head"><span>PARAMETER</span><span>SILICON MOSFET</span><span>CNFET</span></div>
+    <div class="table-row"><b>Channel</b><span>Silicon</span><strong>Semiconducting CNT</strong></div>
+    <div class="table-row"><b>Geometry</b><span>3D / thin-body</span><strong>Quasi-1D</strong></div>
+    <div class="table-row"><b>Transport</b><span>Drift-diffusion / quasi-ballistic</span><strong>Can approach ballistic</strong></div>
+    <div class="table-row"><b>Mobility</b><span>Depends on structure</span><strong>High potential mobility</strong></div>
+    <div class="table-row"><b>Threshold</b><span>Device design and doping</span><strong>Influenced by CNT diameter</strong></div>
+    <div class="table-row"><b>Technology</b><span>Commercially mature</span><strong>Emerging research</strong></div>
+  </div>
+
+  <div class="callout">
+    CNFETs show promising electrical properties, but large-scale manufacturing and integration remain important challenges.
+  </div>
+</section>
+
+<!-- SLIDE 10 -->
+<section class="slide">
+  <div class="slide-heading">
+    <span class="eyebrow">09 / APPLICATIONS & CONCLUSION</span>
+    <h1>Where could CNFETs <span>take us?</span></h1>
+    <p>Potential applications of carbon nanotube electronics.</p>
+  </div>
+
+  <div class="application-grid">
+    <div class="application-card">
+      <div class="app-symbol">▣</div>
+      <h3>High-Speed Processors</h3>
+      <p>Potential for fast, energy-efficient logic and memory circuits.</p>
+    </div>
+    <div class="application-card">
+      <div class="app-symbol">⌁</div>
+      <h3>Medical & Gas Sensors</h3>
+      <p>Detecting electrical changes caused by gases and biological molecules.</p>
+    </div>
+    <div class="application-card">
+      <div class="app-symbol">◇</div>
+      <h3>Flexible Electronics</h3>
+      <p>Possibilities for wearable devices and flexible electronic systems.</p>
+    </div>
+    <div class="application-card">
+      <div class="app-symbol">⌁</div>
+      <h3>High-Frequency Circuits</h3>
+      <p>Potential for advanced radio-frequency electronic systems.</p>
+    </div>
+  </div>
+
+  <div class="final-message">
+    <span class="eyebrow">THE FUTURE OF NANO ELECTRONICS</span>
+    <h2>Silicon built the digital world.<br><span>Carbon nanotubes may help shape its future.</span></h2>
+    <p>Thank you!</p>
+    <button class="outline-btn" onclick="restartPresentation()">↻ Restart Presentation</button>
+  </div>
+</section>
+
+<!-- SLIDE 11 -->
+<section class="slide">
+  <div class="slide-heading">
+    <span class="eyebrow">10 / TEST YOUR UNDERSTANDING</span>
+    <h1>Quick <span>knowledge check.</span></h1>
+    <p>Let's see how much you understood about CNFETs!</p>
+  </div>
+  <div class="quiz-card">
+    <div class="quiz-count" id="quizCount">QUESTION 01 / 05</div>
+    <h2 id="quizQuestion"></h2>
+    <div id="quizOptions" class="quiz-options"></div>
+    <p id="quizFeedback"></p>
+    <button class="primary-btn" id="quizNext" onclick="nextQuestion()" disabled>Next Question →</button>
+  </div>
+  <div class="final-quote">"A tiny nanotube. A giant possibility."</div>
+</section>
+
+</main>
+
+<footer class="navigation">
+  <button id="prevBtn" class="nav-btn" onclick="prevSlide()">← Previous</button>
+  <div class="slide-counter"><span id="currentSlide">01</span> / <span id="totalSlides">11</span></div>
+  <button id="nextBtn" class="nav-btn next" onclick="nextSlide()">Next →</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
